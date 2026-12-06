@@ -5,9 +5,10 @@
 
 At Lyft, I contribute to B2B and Health products within its European mobility business (FREENOW). I integrate AI coding agents into my day-to-day engineering workflow.
 
+Previously, I worked at Hosthub and freelanced with agencies such as Map to Moon.
+
 🌍 **Founder of [OmorSea](https://omorsea.com/)** — a platform for organizing and joining beach clean-up events, built from the ground up.
 
-Previously, I worked at Hosthub and freelanced with agencies such as Map to Moon.
 
 ### 🧰 Technologies & Tools
 
